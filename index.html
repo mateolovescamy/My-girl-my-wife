@@ -3,95 +3,149 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Para ti mi cosaron 💗</title>
+<title>Para Camy ❤️</title>
+
 <style>
-body{margin:0; background:#fdeee7; font-family:'Segoe UI',sans-serif; overflow:hidden; text-align:center;}
-.hidden{display:none;}
-#startBtn{
-  font-size:26px; padding:20px 40px; margin-top:40vh;
-  background:#ff6699; color:#fff; border:none; border-radius:30px;
-  cursor:pointer; animation:pulse 1.2s infinite;
+body{
+    margin:0;
+    padding:20px;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, #f8e8df, #ffd6e8);
+    text-align:center;
 }
-@keyframes pulse{0%{transform:scale(1);}50%{transform:scale(1.1);}100%{transform:scale(1);}}
-#mainContent{opacity:0; transition:1s;}
-h1{margin-top:30px; font-size:28px;}
-#frase{font-size:18px; margin:20px; max-width:800px; margin:auto;}
-.tree{position:relative; width:300px; height:300px; margin:40px auto;}
-.trunk{position:absolute; bottom:0; left:50%; width:40px; height:120px; background:#8b5a2b; transform:translateX(-50%); border-radius:10px;}
-.heart{position:absolute;color:red;font-size:20px;animation:float 6s infinite ease-in-out;}
-@keyframes float{0%{transform:translateY(0);}50%{transform:translateY(-20px);}100%{transform:translateY(0);}}
-.falling{position:fixed; top:-10px;color:#ff4d6d;animation:fall linear infinite;}
-@keyframes fall{to{transform:translateY(110vh);}}
-#contador{margin-top:20px;font-size:20px;}
+
+h1{
+    font-size:26px;
+}
+
+.texto{
+    max-width:600px;
+    margin:20px auto;
+    font-size:15px;
+    line-height:1.6;
+}
+
+button{
+    padding:12px 25px;
+    font-size:16px;
+    background:#ff4d6d;
+    color:white;
+    border:none;
+    border-radius:25px;
+    cursor:pointer;
+    margin:20px 0;
+}
+
+button:hover{
+    background:#e63956;
+}
+
+.contador{
+    font-size:18px;
+    margin-top:20px;
+}
+
+.arbol{
+    position:relative;
+    width:300px;
+    height:350px;
+    margin:30px auto;
+}
+
+.tronco{
+    position:absolute;
+    bottom:0;
+    left:50%;
+    transform:translateX(-50%);
+    width:60px;
+    height:130px;
+    background:#8b5a2b;
+    border-radius:20px;
+}
+
+.copa{
+    position:absolute;
+    bottom:110px;
+    left:50%;
+    transform:translateX(-50%);
+    width:260px;
+    height:220px;
+}
+
+.corazon{
+    position:absolute;
+    font-size:22px;
+    animation:latido 2s infinite;
+}
+
+@keyframes latido{
+    0%{transform:scale(1);}
+    50%{transform:scale(1.2);}
+    100%{transform:scale(1);}
+}
 </style>
 </head>
+
 <body>
 
-<button id="startBtn">Para ti mí cosaron 💗</button>
+<h1>Para el amor de mi vida 💕 Camy ❤️</h1>
 
-<div id="mainContent" class="hidden">
+<button onclick="reproducir()">Tócalo mi corazón es para ti 💗</button>
 
-<h1>Para el amor de mi vida: Camy ❤️</h1>
-<div id="frase">
-"Te amo mi amorcito, me llevas siempre a imaginar una vida donde te pueda hacer feliz..."
+<div class="texto">
+<p>"Te amo mi amorcito, me llevas siempre a imaginar una vida donde te pueda hacer feliz y puedas estar conmigo.</p>
+<p>Con la niña más divertida, la de las caritas tiernas, la enojona que me hace muy feliz, la niña con la que hablo cualquier estupidez y me sigue el juego.</p>
+<p>La niña divertida que comparte mi neurona y celebra y apoya mis logros. Contigo todo es tan suficiente y lo único que quiero es estar contigo, porque contigo todo es suficiente. Me haces sentir lleno.</p>
+<p>La bebé sensible y detallista, la niña alegre de los ojitos y labios más tiernos.</p>
+<p>Te amo demasiado mi amor, eres lo más lindo que me dio la vida y voy a cuidar ese corazoncito tuyo con cada fragmento de mi alma. Te amo demasiado mi niña 🥹💕💕"</p>
 </div>
 
-<div class="tree"><div class="trunk"></div></div>
-<div id="contador"></div>
+<div class="contador" id="contador"></div>
 
+<div class="arbol">
+    <div class="copa">
+        <div class="corazon" style="top:10px; left:110px;">❤️</div>
+        <div class="corazon" style="top:20px; left:70px;">❤️</div>
+        <div class="corazon" style="top:20px; left:150px;">❤️</div>
+        <div class="corazon" style="top:60px; left:30px;">❤️</div>
+        <div class="corazon" style="top:50px; left:80px;">❤️</div>
+        <div class="corazon" style="top:60px; left:130px;">❤️</div>
+        <div class="corazon" style="top:50px; left:180px;">❤️</div>
+        <div class="corazon" style="top:100px; left:20px;">❤️</div>
+        <div class="corazon" style="top:110px; left:70px;">❤️</div>
+        <div class="corazon" style="top:100px; left:120px;">❤️</div>
+        <div class="corazon" style="top:110px; left:170px;">❤️</div>
+        <div class="corazon" style="top:100px; left:220px;">❤️</div>
+        <div class="corazon" style="top:150px; left:60px;">❤️</div>
+        <div class="corazon" style="top:150px; left:120px;">❤️</div>
+        <div class="corazon" style="top:150px; left:180px;">❤️</div>
+    </div>
+    <div class="tronco"></div>
 </div>
 
-<audio id="music" src="tu-cancion.mp3"></audio>
+<audio id="musica" src="cancion.mp3"></audio>
 
 <script>
-// botón que activa la música y muestra el contenido
-document.getElementById('startBtn').addEventListener('click', function(){
-  const main = document.getElementById('mainContent');
-  const music = document.getElementById('music');
-  main.classList.remove('hidden');
-  main.style.opacity='1';
-  this.style.display='none';
-  music.play();
-});
-
-// corazones en el árbol
-const tree = document.querySelector('.tree');
-for(let i=0;i<80;i++){
-  let heart=document.createElement('div');
-  heart.className='heart';
-  heart.innerHTML='❤️';
-  heart.style.left=Math.random()*260+'px';
-  heart.style.top=Math.random()*180+'px';
-  heart.style.animationDuration=(4+Math.random()*4)+'s';
-  tree.appendChild(heart);
+function reproducir(){
+    document.getElementById("musica").play();
 }
 
-// corazones cayendo
-setInterval(()=>{
-  let fall=document.createElement('div');
-  fall.className='falling';
-  fall.innerHTML='💗';
-  fall.style.left=Math.random()*100+'vw';
-  fall.style.animationDuration=(3+Math.random()*5)+'s';
-  document.body.appendChild(fall);
-  setTimeout(()=>fall.remove(),8000);
-},300);
+const fechaInicio = new Date("2025-04-14T00:00:00");
 
-// contador desde 14 feb 2025
 function actualizarContador(){
-  const inicio=new Date("2025-02-14T00:00:00");
-  const ahora=new Date();
-  const diff=ahora-inicio;
+    const ahora = new Date();
+    const diferencia = ahora - fechaInicio;
 
-  const dias=Math.floor(diff/(1000*60*60*24));
-  const horas=Math.floor((diff/(1000*60*60))%24);
-  const minutos=Math.floor((diff/(1000*60))%60);
-  const segundos=Math.floor((diff/1000)%60);
+    const dias = Math.floor(diferencia / (1000*60*60*24));
+    const horas = Math.floor((diferencia / (1000*60*60)) % 24);
+    const minutos = Math.floor((diferencia / (1000*60)) % 60);
+    const segundos = Math.floor((diferencia / 1000) % 60);
 
-  document.getElementById('contador').innerHTML=
-  `Mi amor por ti comenzó hace:<br>
-  ${dias} días ${horas} horas ${minutos} minutos ${segundos} segundos ❤️`;
+    document.getElementById("contador").innerHTML =
+    "Mi amor por ti comenzó hace:<br>" +
+    dias + " días " + horas + " horas " + minutos + " minutos " + segundos + " segundos ❤️";
 }
+
 setInterval(actualizarContador,1000);
 </script>
 
