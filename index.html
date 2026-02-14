@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para ti mi cosaron 💗</title>
+<style>
+body{margin:0; background:#fdeee7; font-family:'Segoe UI',sans-serif; overflow:hidden; text-align:center;}
+.hidden{display:none;}
+#startBtn{
+  font-size:26px; padding:20px 40px; margin-top:40vh;
+  background:#ff6699; color:#fff; border:none; border-radius:30px;
+  cursor:pointer; animation:pulse 1.2s infinite;
+}
+@keyframes pulse{0%{transform:scale(1);}50%{transform:scale(1.1);}100%{transform:scale(1);}}
+#mainContent{opacity:0; transition:1s;}
+h1{margin-top:30px; font-size:28px;}
+#frase{font-size:18px; margin:20px; max-width:800px; margin:auto;}
+.tree{position:relative; width:300px; height:300px; margin:40px auto;}
+.trunk{position:absolute; bottom:0; left:50%; width:40px; height:120px; background:#8b5a2b; transform:translateX(-50%); border-radius:10px;}
+.heart{position:absolute;color:red;font-size:20px;animation:float 6s infinite ease-in-out;}
+@keyframes float{0%{transform:translateY(0);}50%{transform:translateY(-20px);}100%{transform:translateY(0);}}
+.falling{position:fixed; top:-10px;color:#ff4d6d;animation:fall linear infinite;}
+@keyframes fall{to{transform:translateY(110vh);}}
+#contador{margin-top:20px;font-size:20px;}
+</style>
+</head>
+<body>
+
+<button id="startBtn">Para ti mí cosaron 💗</button>
+
+<div id="mainContent" class="hidden">
+
+<h1>Para el amor de mi vida: Camy ❤️</h1>
+<div id="frase">
+"Te amo mi amorcito, me llevas siempre a imaginar una vida donde te pueda hacer feliz..."
+</div>
+
+<div class="tree"><div class="trunk"></div></div>
+<div id="contador"></div>
+
+</div>
+
+<audio id="music" src="tu-cancion.mp3"></audio>
+
+<script>
+// botón que activa la música y muestra el contenido
+document.getElementById('startBtn').addEventListener('click', function(){
+  const main = document.getElementById('mainContent');
+  const music = document.getElementById('music');
+  main.classList.remove('hidden');
+  main.style.opacity='1';
+  this.style.display='none';
+  music.play();
+});
+
+// corazones en el árbol
+const tree = document.querySelector('.tree');
+for(let i=0;i<80;i++){
+  let heart=document.createElement('div');
+  heart.className='heart';
+  heart.innerHTML='❤️';
+  heart.style.left=Math.random()*260+'px';
+  heart.style.top=Math.random()*180+'px';
+  heart.style.animationDuration=(4+Math.random()*4)+'s';
+  tree.appendChild(heart);
+}
+
+// corazones cayendo
+setInterval(()=>{
+  let fall=document.createElement('div');
+  fall.className='falling';
+  fall.innerHTML='💗';
+  fall.style.left=Math.random()*100+'vw';
+  fall.style.animationDuration=(3+Math.random()*5)+'s';
+  document.body.appendChild(fall);
+  setTimeout(()=>fall.remove(),8000);
+},300);
+
+// contador desde 14 feb 2025
+function actualizarContador(){
+  const inicio=new Date("2025-02-14T00:00:00");
+  const ahora=new Date();
+  const diff=ahora-inicio;
+
+  const dias=Math.floor(diff/(1000*60*60*24));
+  const horas=Math.floor((diff/(1000*60*60))%24);
+  const minutos=Math.floor((diff/(1000*60))%60);
+  const segundos=Math.floor((diff/1000)%60);
+
+  document.getElementById('contador').innerHTML=
+  `Mi amor por ti comenzó hace:<br>
+  ${dias} días ${horas} horas ${minutos} minutos ${segundos} segundos ❤️`;
+}
+setInterval(actualizarContador,1000);
+</script>
+
+</body>
+</html>
